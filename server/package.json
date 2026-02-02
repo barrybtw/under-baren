@@ -1,0 +1,20 @@
+{
+  "name": "under-buret-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend server for Under Buret contact form",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "nodemailer": "^6.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
