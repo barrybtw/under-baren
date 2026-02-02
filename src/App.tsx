@@ -18,7 +18,6 @@ interface ContactFormData {
 }
 
 function App() {
-  const [activeSection, setActiveSection] = useState("home");
   const [isScrolled, setIsScrolled] = useState(false);
   const [formData, setFormData] = useState<ContactFormData>({
     name: "",
@@ -132,7 +131,6 @@ function App() {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
-      setActiveSection(sectionId);
     }
   };
 
