@@ -167,12 +167,15 @@ function App() {
           <h1 className="hero-title">Under Buret</h1>
           <p className="hero-subtitle">Aalborgs Fedeste Natklub</p>
           <p className="hero-tagline">Hvor natten kommer til live</p>
-          <button
-            className="cta-button"
-            onClick={() => scrollToSection("events")}
-          >
-            Se Kommende Events
-          </button>
+          <div className="cta-group">
+            <button
+              className="cta-button"
+              onClick={() => scrollToSection("events")}
+            >
+              Se Kommende Events
+            </button>
+            <button className="book-table-button">Book Bord</button>
+          </div>
         </div>
       </section>
 

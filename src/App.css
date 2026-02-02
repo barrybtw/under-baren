@@ -203,6 +203,32 @@ body {
   animation: fadeInUp 1s ease 0.6s backwards;
 }
 
+.cta-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.book-table-button {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--gradient-secondary);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(245, 87, 108, 0.25);
+  animation: fadeInUp 1s ease 0.8s backwards;
+}
+
+.book-table-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(245, 87, 108, 0.35);
+}
+
 .cta-button:hover {
   background: white;
   color: #764ba2;
